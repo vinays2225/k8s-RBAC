@@ -1,7 +1,7 @@
 apiVersion: v1
 data:
   mapRoles: |
-    - rolearn: arn:aws:iam::160885265516:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-ZcnAmDD4gkpk
+    - rolearn: arn:aws:iam::652546415525:role/eksctl-roboshop-dev-nodegroup-robo-NodeInstanceRole-MRkV5bpV7dxZ
       groups:
       - system:bootstrappers
       - system:nodes
@@ -13,8 +13,8 @@ data:
       username: vinay    
 kind: ConfigMap
 metadata:
-  creationTimestamp: "2026-12-21T02:07:18Z"
+  creationTimestamp: "2026-12-27T05:11:11Z"
   name: aws-auth
   namespace: kube-system
-  resourceVersion: "1258"
-  uid: da59995d-6065-44d7-9249-2e09f4f1fdcb
+  resourceVersion: "1367"
+  uid: d6a4977f-7dc9-4c43-b4c7-9252e111e4e9
