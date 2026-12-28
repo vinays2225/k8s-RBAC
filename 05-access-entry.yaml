@@ -12,11 +12,15 @@ accessConfig:
   authenticationMode: API_AND_CONFIG_MAP
   accessEntries:
       # role arn
-    - principalARN: arn:aws:iam::652546415525:role/roboshop-junior
+    # - principalARN: arn:aws:iam::652546415525:role/roboshop-junior
+    #   type: STANDARD # optional Type
+    #   kubernetesGroups: # optional Kubernetes groups
+    #     - roboshop-junior # groups can used to give permissions via RBAC
+    # - principalARN: arn:aws:iam::652546415525:role/eks-senior
+    #   type: STANDARD # optional Type
+    #   kubernetesGroups: # optional Kubernetes groups
+    #     - eks-senior # groups can used to give permissions via RBAC   
+    - principalARN: arn:aws:iam::652546415525:role/roboshop-eks-trainee
       type: STANDARD # optional Type
       kubernetesGroups: # optional Kubernetes groups
-        - roboshop-junior # groups can used to give permissions via RBAC
-    - principalARN: arn:aws:iam::652546415525:role/eks-senior
-      type: STANDARD # optional Type
-      kubernetesGroups: # optional Kubernetes groups
-        - eks-senior # groups can used to give permissions via RBAC    
+        - eks-senior # groups can used to give permissions via RBAC        

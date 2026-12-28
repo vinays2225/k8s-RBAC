@@ -6,11 +6,11 @@ data:
       - system:bootstrappers
       - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
-  mapUsers: |
-    - groups:
-      - eks-pod-role
-      userarn: arn:aws:iam::652546415525:user/vinay
-      username: vinay    
+  # mapUsers: |
+  #   - groups:
+  #     - eks-pod-role
+  #     userarn: arn:aws:iam::652546415525:user/vinay
+  #     username: vinay    
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-27T05:11:11Z"
