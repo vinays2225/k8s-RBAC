@@ -23,4 +23,4 @@ accessConfig:
     - principalARN: arn:aws:iam::652546415525:role/roboshop-eks-trainee
       type: STANDARD # optional Type
       kubernetesGroups: # optional Kubernetes groups
-        - eks-senior # groups can used to give permissions via RBAC        
+        - roboshop-trainee # groups can used to give permissions via RBAC        
